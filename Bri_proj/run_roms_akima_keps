@@ -7,7 +7,7 @@
 #SBATCH --ntasks=512
 #SBATCH --ntasks-per-node=128
 #SBATCH --account=m4304
-#SBATCH --output=roms_beaufort_jet_ice_w_dvd_akima_keps_002.out         #Send stdout/err to "Example1Out.[jobID]"
+#SBATCH --output=roms_beaufort_jet_ice_w_dvd_akima_keps_003.out         #Send stdout/err to "Example1Out.[jobID]"
 
 WORK_DIR=/global/homes/b/bundzis/Projects/Beaufort_ROMS_idealized_jet_updated
 cd $WORK_DIR
