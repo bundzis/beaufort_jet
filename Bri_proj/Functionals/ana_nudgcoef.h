@@ -220,6 +220,18 @@
               END DO                       
              END DO
       END IF
+!    
+      IF (ANY(LnudgeTCLM(:,ng))) THEN
+          DO itrc=1,NTCLM(ng)
+            DO k=1,N(ng)
+              DO j=JstrT,JendT
+                DO i=IstrT,IendT
+                  CLIMA(ng)%Tnudgcof(i,j,k,itrc)=wrk(i,j)
+                END DO
+              END DO
+            END DO
+          END DO
+      END IF
 #  endif
 
 #else
